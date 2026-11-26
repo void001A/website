@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% load static %}{% block content %}
+{% include "partials/banner.html" %}<section class="section-area section-sp1 bg-light"><div class="container"><p>نام‌ها، معرفی‌ها و تصاویر برای نمایش قالب استفاده شده‌اند و پروفایل مدرس واقعی نیستند.</p><div class="row">{% for instructor in instructors %}<div class="col-xl-4 col-sm-6 m-b30">{% include "partials/instructor.html" %}</div>{% empty %}<p>مدرسی برای نمایش موجود نیست.</p>{% endfor %}</div></div></section>
+{% endblock %}

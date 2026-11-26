@@ -1,0 +1,17 @@
+{% load static %}<div class="blog-post style2">
+<div class="ld-post-media">
+<img alt="{{ post.title }}" src="{% static post.image %}" loading="lazy" decoding="async"/>
+<a class="post-btn" href="{% url 'article' post.id %}">
+<i class="icon-move-left"></i>
+</a>
+</div>
+<div class="ld-post-info">
+<div class="ld-post-header">
+<h3 class="ld-post-title"><a href="{% url 'article' post.id %}">{{ post.title }}</a></h3>
+<p>{{ post.summary }}</p>
+</div>
+<div class="ld-post-footer">
+<ul class="ld-post-meta"><li>تحریریه نمونه ادی‌تینک</li></ul>
+</div>
+</div>
+</div>

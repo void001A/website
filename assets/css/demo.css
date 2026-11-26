@@ -1,0 +1,43 @@
+/* Small additions to the retained EduThink stylesheet. */
+body{font-family:Vazir,IRANSans,sans-serif;overflow-wrap:anywhere}
+.account-bar{display:flex;gap:20px;align-items:center;justify-content:flex-end;flex-wrap:wrap;padding-block:12px}
+.account-bar form{margin:0}.site-search{display:flex;align-items:center;gap:8px;margin-inline-start:auto;max-width:340px}.site-search .form-control{width:auto;flex:1;min-width:150px;padding-block:6px}.demo-panel{background:#fff;border:1px solid #e0e9e3;border-radius:18px;padding:28px;height:auto}
+.demo-panel h1,.demo-panel h2,.demo-panel h3{line-height:1.65}.demo-panel p{line-height:2}
+.demo-panel label{display:block;margin-block:16px 8px}.demo-panel input[type=checkbox]{display:block;float:none}
+.demo-panel select[multiple]{min-height:160px}.form-control:focus{outline:2px solid var(--bs-primary-700);outline-offset:2px}
+.demo-reading{max-width:920px}.demo-profile{width:100%;max-width:380px;border-radius:24px}.demo-article-image{width:100%;max-height:370px;object-fit:cover;border-radius:12px}
+.demo-banner-art{max-height:210px;object-fit:contain;width:100%}.demo-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.demo-search input{width:auto;flex:1;min-width:130px}
+.errorlist{list-style:none;padding:10px 0;color:#a02121}.errorlist li{line-height:1.8}.alert a{text-decoration:underline}
+.demo-admin{max-width:1600px}.demo-admin-nav{background:#1d7d57;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px;position:sticky;top:105px}
+.demo-admin-nav a{color:#fff;padding:10px 12px;border-radius:8px}.demo-admin-nav a:hover,.demo-admin-nav a[aria-current=page]{background:#ffe010;color:#222}
+.demo-stat{font-size:40px;color:#1d7d57}.table th,.table td{white-space:normal;min-width:130px}.table th{text-align:right}
+.lesson-list{padding-inline-start:24px;margin:0}.lesson-list li{padding:16px 0;border-bottom:1px solid #e5ede8}.lesson-list span{display:block;font-size:13px;color:#52665a}
+[aria-current=page]{font-weight:700}.demo-comment{border-bottom:1px solid #e0e9e3;margin-bottom:24px;padding-block:16px}
+.course-footer{display:flex;justify-content:space-between;gap:8px;font-size:12px}.rating-wrap{gap:12px;flex-wrap:wrap;font-size:13px}
+.course-card .course-title{font-size:19px;line-height:1.8}.course-hover .btn{position:relative;z-index:2}.auth-form h1{line-height:1.8}.auth-form .form-control{margin-bottom:8px}
+@media(max-width:767px){.demo-panel{padding:20px}.demo-admin-nav{position:static;flex-direction:row;overflow:auto;flex-wrap:wrap}.demo-admin-nav a{font-size:13px;padding:8px}.account-bar{justify-content:center;gap:12px}.course-card-list{display:block}.course-card-list .course-media{width:100%;max-width:none}.demo-search .btn{white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Header nav: account actions and course search */
+.navigation-list .nav > li > .nav-action-link{display:inline-flex;align-items:center;gap:7px}
+.nav-icon{width:18px;height:18px;flex:0 0 18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.nav-logout-item{display:inline-flex}
+.nav-logout{margin:0;display:flex}
+.nav-logout .nav-action-link{background:none;border:0;color:var(--bs-body-color);font:inherit;font-size:16px;font-weight:500;line-height:1.1;cursor:pointer;padding:30px 12px}
+.nav-logout .nav-action-link:hover{color:var(--bs-heading-color)}
+@media(min-width:1600px){.nav-logout .nav-action-link{font-size:18px;padding:35px 20px}}
+.nav-search-item{display:inline-flex;align-items:center;padding-inline:10px}
+.nav-search{display:flex;align-items:center;width:236px;max-width:100%;border:1px solid #d7e4dc;border-radius:999px;background:#fff;padding:2px 4px 2px 10px}
+.nav-search .nav-icon{color:#1d7d57;width:16px;height:16px;flex:0 0 16px}
+.nav-search-input{flex:1;min-width:0;height:auto;border:0;background:transparent;box-shadow:none;padding:5px 6px;font-size:13px;color:#222}
+.nav-search-input:focus{outline:none;box-shadow:none}
+.nav-search-btn{display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:#1d7d57;color:#fff}
+.nav-search-btn .nav-icon{width:14px;height:14px;color:#fff}
+@media(max-width:991.98px){.navigation-list .nav > li > .nav-action-link{display:flex;align-items:center;gap:10px}.nav-logout-item,.nav-logout{display:block;width:100%}.nav-logout .nav-action-link{display:flex;align-items:center;gap:10px;width:100%;text-align:right;font-size:15px;padding:15px 20px;border-bottom:1px solid var(--bs-border-color)}.nav-search-item{display:block;width:100%;padding:15px 20px;border-bottom:1px solid var(--bs-border-color)}.nav-search{width:100%}}
+.navigation-list .nav > li > .nav-action-link span{white-space:nowrap}
+/* Badge text: Persian words rotate as one unit and never break mid-word */
+.word-rotate-box .rotate-text.rotate-word{white-space:nowrap}
+@media(max-width:1399.98px){.navigation-list .nav > li > a{padding:28px 9px;font-size:15px}.nav-logout .nav-action-link{padding:28px 9px;font-size:15px}.nav-search-item{padding-inline:4px}.nav-search{width:180px}}
+/* Comment view counter: eye icon + Persian count at the end of each comment */
+.comment-views{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:#52665a}
+.comment-view-icon{width:17px;height:17px;flex:0 0 17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

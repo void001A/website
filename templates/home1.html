@@ -1,0 +1,229 @@
+{% extends "base.html" %}{% load static %}{% block content %}
+
+<!-- begin::Hero Banner -->
+<section class="hero-banner-one" style="background-image: url(/static/images/hero-banner/bg-lines.png);">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-xl-7 col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+<div class="hero-content">
+<img alt="" class="animted-star star1" src="/static/images/star/star5.svg" loading="lazy" decoding="async"/>
+<img alt="" class="animted-star star2" src="/static/images/star/star6.svg" loading="lazy" decoding="async"/>
+<h1 class="title m-b20">{{ site.hero_title }}</h1>
+<p>{{ site.hero_text }}</p>
+<a class="btn btn-primary btn-lg btn-standard" href="/course-grid.html">
+<span class="btn-icon">
+<img alt="" src="/static/images/icon/arrow.svg" loading="lazy" decoding="async"/>
+</span>
+							دوره‌ها را بیابید
+						</a>
+</div>
+</div>
+<div class="col-xl-5 col-lg-6 align-self-end wow fadeInRight" data-wow-delay="0.2s">
+<div class="hero-thumbnail">
+<img alt="" src="/static/images/hero-banner/thumbnail1.png" width="850" height="760" fetchpriority="high" decoding="async"/>
+</div>
+</div>
+</div>
+<div class="instructors-section wow fadeInLeft" data-wow-delay="0.3s">
+<h6 class="instructors-title">{{ instructor_count|fa }} مدرس نمونه</h6>
+<div class="instructors-avatars">
+<img alt="مربی ۱" src="/static/images/hero-banner/instructor1.webp" loading="lazy" decoding="async"/>
+<img alt="مربی ۲" src="/static/images/hero-banner/instructor2.webp" loading="lazy" decoding="async"/>
+<img alt="مربی ۳" src="/static/images/hero-banner/instructor3.webp" loading="lazy" decoding="async"/>
+<div class="more-instructors"><i class="fa fa-plus"></i></div>
+</div>
+</div>
+</div>
+</section>
+<!-- end::Hero Banner -->
+<!-- begin::Marquee One -->
+<div class="marquee-one bg-secondary">
+<div class="swiper marquee-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							۵۰۰۰+ عضویت
+						</span>
+</div>
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							گواهینامه‌های آنلاین
+						</span>
+</div>
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							مربیان برتر
+						</span>
+</div>
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							۲۵۰۰+ دوره آنلاین
+						</span>
+</div>
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							۵۶+ جایزه فوق‌العاده
+						</span>
+</div>
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							۵۰۰۰+ عضویت
+						</span>
+</div>
+<div class="swiper-slide">
+<span>
+<img alt="" src="/static/images/star.svg" loading="lazy" decoding="async"/>
+							گواهینامه‌های آنلاین
+						</span>
+</div>
+</div>
+</div>
+</div>
+<!-- end::Marquee One -->
+<!-- begin::Learning Focused on Your Goals -->
+<section class="section-area section-sp2 bg-primary about-section-one">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-xl-4">
+<div class="row align-items-center">
+<div class="col-xl-12 d-none d-xl-block wow fadeInUp" data-wow-delay="0.1s">
+<div class="mask-media1 m-b15">
+<img alt="" src="/static/images/about/pic1.webp" loading="lazy" decoding="async"/>
+</div>
+</div>
+<div class="col-xl-12 m-b30 wow fadeInUp" data-wow-delay="0.2s">
+<div class="d-flex gap-4">
+<div class="word-rotate-wrap">
+<div class="word-rotate-box">
+<span class="word-rotate">پخش ویدئو پخش ویدئو</span>
+</div>
+<a class="" href="/courses/python-foundations/">
+<i class="fa fa-play ms-1"></i>
+</a>
+</div>
+<p class="text-xl text-white mb-0">با <span class="text-secondary">۲۰۰+</span> <br/>موسسه و مربی در سطح جهانی <br/>یاد بگیرید</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-xl-8 ps-xxl-5">
+<div class="row align-items-end">
+<div class="col-lg-6 col-md-6 m-b30 wow fadeInUp" data-wow-delay="0.3s">
+<div class="heading-bx style1 mb-0">
+<h2 class="title-head-sm text-white m-b0">یادگیری متمرکز بر اهداف شما</h2>
+</div>
+</div>
+<div class="col-lg-6 col-md-6 m-b30 wow fadeInUp" data-wow-delay="0.4s">
+<ul class="list-style1 text-white m-0">
+<li>از مربیان برتر شهر خود بیاموزید</li>
+<li>کلاس‌های حضوری و رفع اشکال</li>
+<li>دسترسی اضافی به یادگیری آنلاین</li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div class="col-lg-4 col-md-6 m-b30 wow fadeInUp" data-wow-delay="0.5s">
+<div class="featured-bx1 data-item-hover">
+<div class="featured-media data-img-hover" data-displacement="/static/libs/tree/effect6.jpg" data-intensity="0.2" data-speedin="1" data-speedout="1">
+<img alt="" src="/static/images/featured/featured1/img1.webp" loading="lazy" decoding="async"/>
+</div>
+<div class="featured-content">
+<h3 class="featured-title"><a class="stretched-link" href="/blog-sidebar.html">کلاس‌های زنده روزانه</a></h3>
+<p>با مربیان تعامل کنید، سوال بپرسید، در نظرسنجی‌های زنده شرکت کنید و ابهامات خود را برطرف کنید.</p>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-md-6 m-b30 wow fadeInUp" data-wow-delay="0.6s">
+<div class="featured-bx1 data-item-hover">
+<div class="featured-media data-img-hover" data-displacement="/static/libs/tree/effect6.jpg" data-intensity="0.2" data-speedin="1" data-speedout="1">
+<img alt="" src="/static/images/featured/featured1/img2.webp" loading="lazy" decoding="async"/>
+</div>
+<div class="featured-content">
+<h3 class="featured-title"><a class="stretched-link" href="/blog-sidebar.html">تمرین و مرور</a></h3>
+<p>یادگیری فراتر از کلاس‌ها با بخش تمرین، آزمون‌های شبیه‌سازی‌شده و ...</p>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-md-6 m-b30 wow fadeInUp" data-wow-delay="0.7s">
+<div class="featured-bx1 data-item-hover">
+<div class="featured-media data-img-hover" data-displacement="/static/libs/tree/effect6.jpg" data-intensity="0.2" data-speedin="1" data-speedout="1">
+<img alt="" src="/static/images/featured/featured1/img3.webp" loading="lazy" decoding="async"/>
+</div>
+<div class="featured-content">
+<h3 class="featured-title"><a class="stretched-link" href="/blog-sidebar.html">یادگیری در هر زمان</a></h3>
+<p>یک اشتراک به شما دسترسی به تمام کلاس‌های زنده و ضبط‌شده می‌دهد.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- end::Learning Focused on Your Goals -->
+<!-- begin::Explore Top Courses -->
+<section class="section-area section-sp2 bg-light"><div class="container"><div class="heading-bx style1"><h2 class="title-head">برترین دوره‌ها را کاوش کنید</h2><p>قیمت‌ها و سرفصل‌ها نمونه‌اند؛ هیچ پرداختی انجام نمی‌شود.</p></div><div class="row">{% for course in featured %}<div class="col-xl-4 col-md-6 m-b30">{% include "partials/course_card.html" %}</div>{% empty %}<p>دوره‌ای برای نمایش موجود نیست.</p>{% endfor %}</div><a class="btn btn-primary" href="/course-grid.html">همه دوره‌ها</a></div></section>
+<!-- end::Explore Top Courses -->
+<!-- begin::Courses & Categories -->
+<section class="section-area section-sp1 bg-white"><div class="container"><div class="heading-bx"><h2 class="title-head">مسیر یادگیری خود را پیدا کنید</h2></div><div class="row">{% for category in nav_categories %}<div class="col-md-4 m-b30"><div class="demo-panel"><h3 class="categorie-title"><a href="/course-grid.html?category={{ category.id|urlencode }}">{{ category.title }}</a></h3><p>{{ category.description }}</p></div></div>{% endfor %}</div></div></section>
+<!-- end::Courses & Categories -->
+<!-- begin::Foo Highly Skilled Mentors -->
+<section class="section-area section-sp1 bg-light" style="background-image: url(/static/images/background/team-bg.png); background-repeat: no-repeat;"><div class="container"><div class="heading-bx"><h2 class="title-head">با مدرسان نمونه آشنا شوید</h2></div><div class="row">{% for instructor in instructors %}<div class="col-xl-4 col-sm-6 m-b30">{% include "partials/instructor.html" %}</div>{% endfor %}</div></div></section>
+<!-- end::Foo Highly Skilled Mentors -->
+<!-- begin::What Our Students Have to Say -->
+<section class="section-area section-sp1 testimonial-section-one bg-white"><div class="container"><div class="heading-bx"><h2 class="title-head">تجربه‌های نمونه یادگیری</h2><p>این نقل‌قول‌ها برای نمایش رابط نوشته شده‌اند و نظر مشتری واقعی نیستند.</p></div>{% include "partials/testimonials.html" %}</div></section>
+<!-- end::What Our Students Have to Say -->
+<!-- begin::Brand Swiper -->
+<div class="brand-swiper-section">
+<div class="container">
+<hr class="m-0"/>
+<div class="swiper brand-logo-swiper linear-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand1.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand2.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand3.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand4.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand5.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand1.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="brand-logo">
+<span><img alt="" src="/static/images/brand/brand2.svg" loading="lazy" decoding="async"/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- end::Brand Swiper -->
+
+{% endblock %}

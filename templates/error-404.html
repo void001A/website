@@ -1,0 +1,29 @@
+{% extends "base.html" %}{% load static %}{% block content %}
+
+<!-- begin::Something Went Wrong -->
+<section class="section-area error-section bg-light">
+<div class="container">
+<div class="row align-items-center justify-content-between">
+<div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+<div class="error-thumb">
+<img alt="" src="/static/images/404.png" loading="lazy" decoding="async"/>
+</div>
+</div>
+<div class="col-lg-5 wow fadeInUp" data-wow-delay="0.2s">
+<div class="heading-bx style1">
+<h1 class="title-head">اوه! خطایی رخ داده است.</h1>
+<p>متأسفیم، اما صفحه‌ای که به دنبال آن هستید در دسترس نیست.</p>
+</div>
+<a class="btn btn-secondary btn-standard" href="/index.html">
+<span class="btn-icon">
+<img alt="" src="/static/images/icon/arrow.svg" loading="lazy" decoding="async"/>
+</span>
+							بازگشت به خانه
+						</a>
+</div>
+</div>
+</div>
+</section>
+<!-- end::Something Went Wrong -->
+
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "base.html" %}{% load static %}{% block content %}
+
+<div class="secion-area auth-wrapper">
+<div class="row align-items-center">
+<div class="col-lg-6">
+<div class="swiper auth-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<div class="auth-slide">
+<img alt="" src="/static/images/auth/thumb1.webp" width="636" height="810" fetchpriority="high" decoding="async"/>
+<div class="slider-content" data-swiper-parallax-y="-80">
+<p>با یک هدف کوچک شروع کنید، تمرین را انجام دهید و نتیجه را بررسی کنید. این محیط برای آزمایش مسیر یادگیری ساخته شده است.</p>
+<div class="bottom-info" data-swiper-parallax-y="-40">
+<h6 class="name">محیط آموزشی نمایشی</h6>
+<span>دانشجو</span>
+</div>
+</div>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="auth-slide">
+<img alt="" src="/static/images/auth/thumb2.webp" loading="lazy" decoding="async"/>
+<div class="slider-content" data-swiper-parallax-y="-80">
+<p>با یک هدف کوچک شروع کنید، تمرین را انجام دهید و نتیجه را بررسی کنید. این محیط برای آزمایش مسیر یادگیری ساخته شده است.</p>
+<div class="bottom-info" data-swiper-parallax-y="-40">
+<h6 class="name">محیط آموزشی نمایشی</h6>
+<span>دانشجو</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="auth-navigation">
+<div class="auth-btn-next">
+<i class="fa fa-arrow-right"></i>
+</div>
+<div class="auth-btn-prev">
+<i class="fa fa-arrow-left"></i>
+</div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="auth-form"><div class="logo-wrap"><a href="/"><img alt="ادی‌تینک" class="brand-logo" src="/static/images/logo.svg"/></a></div><h1 class="h4">{{ page_title }}</h1><p>از ایمیل و مشخصات ساختگی استفاده کنید. حساب‌ها فقط در همین اجرای سرور باقی می‌مانند.</p>{% if mode == 'forgot' %}<div class="alert alert-info">بازیابی واقعی رمز و ارسال ایمیل در این نسخه وجود ندارد. پس از توقف سرور، حساب نمایشی جدیدی بسازید. رمز مدیر از تنظیمات محیط هنگام شروع سرور تعیین می‌شود.</div><a href="/login.html">بازگشت به ورود</a>{% else %}<form method="post">{% csrf_token %}<input name="next" type="hidden" value="{{ next }}"/>{% include "partials/form.html" %}<button class="btn btn-primary w-100" type="submit">{% if mode == 'login' %}ورود نمایشی{% else %}ساخت حساب موقت{% endif %}</button></form><p class="mt-4">{% if mode == 'login' %}<a href="/register.html?next={{ next|urlencode }}">ساخت حساب نمایشی</a> · <a href="/forgot-password.html">محدودیت بازیابی رمز</a>{% else %}<a href="/login.html?next={{ next|urlencode }}">قبلاً حساب نمایشی ساخته‌اید؟</a>{% endif %}</p>{% if mode == 'login' %}<div class="alert alert-info">ورود مدیر: نام کاربری <code>admin</code> و رمز <code>123456</code>.</div>{% endif %}{% endif %}</div>
+</div>
+</div>
+</div>
+
+{% endblock %}

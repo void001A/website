@@ -1,0 +1,9 @@
+{% load static %}<div class="team-member style1 data-item-hover">
+<div class="team-media data-img-hover" data-displacement="/static/libs/tree/effect1.jpg" data-intensity="0.4" data-speedin="1" data-speedout="1">
+<img alt="{{ instructor.name }}" src="{% static instructor.image %}" loading="lazy" decoding="async"/>
+</div>
+<div class="team-info">
+<h3 class="member-name"><a class="stretched-link" href="{% url 'instructor' instructor.id %}">{{ instructor.name }}</a></h3>
+<span>{{ instructor.specialty }}</span>
+</div>
+</div>

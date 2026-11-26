@@ -1,0 +1,19 @@
+{% load static %}<div class="course-card">
+<div class="course-media">
+<img alt="{{ course.title }}" src="{% static course.image %}" loading="lazy" decoding="async"/>
+</div>
+<div class="course-content">
+<h3 class="course-title"><a href="{% url 'course' course.id %}">{{ course.title }}</a></h3>
+<div class="rating-wrap"><a href="{% url 'instructor' course.instructor.id %}">{{ course.instructor.name }}</a><span>{{ course.level }}</span></div>
+<div class="course-price">{{ course.price|toman }} {% if course.original_price > course.price %}<del>{{ course.original_price|toman }}</del>{% endif %}</div>
+</div>
+<div class="course-footer"><span>{{ course.hours|fa }} ساعت مسیر پیشنهادی</span><span>{{ course.lessons|length|fa }} درس نمونه</span></div>
+<div class="course-hover">
+<div class="course-content">
+<h3 class="course-title"><a href="{% url 'course' course.id %}">{{ course.title }}</a></h3>
+<div class="rating-wrap"><a href="{% url 'instructor' course.instructor.id %}">{{ course.instructor.name }}</a><span>{{ course.level }}</span></div>
+<p>{{ course.summary }}</p>
+</div>
+<div class="course-footer"><span>{{ course.hours|fa }} ساعت مسیر پیشنهادی</span><span>{{ course.lessons|length|fa }} درس نمونه</span></div>
+</div>
+</div>

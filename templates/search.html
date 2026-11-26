@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% load static %}{% block content %}
+{% include "partials/banner.html" %}<section class="section-area section-sp1 bg-light"><div class="container">
+<form class="demo-search m-b30" action="{% url 'search' %}" method="get"><label class="visually-hidden" for="search-q">جستجو</label><input id="search-q" class="form-control" type="search" name="q" value="{{ q }}" maxlength="150" placeholder="نام دوره، بسته یا مدرس"><button class="btn btn-primary" type="submit">جستجو</button></form>
+{% if q %}
+<p>{{ courses|length|fa }} دوره و {{ packages|length|fa }} بسته برای «{{ q }}» پیدا شد.</p>
+<h2 class="title-head mt-4">دوره‌ها</h2>
+<div class="row">{% for course in courses %}<div class="col-xl-4 col-md-6 m-b30">{% include "partials/course_card.html" %}</div>{% empty %}<div class="demo-panel"><p>دوره‌ای با این عبارت پیدا نشد. از <a href="/course-grid.html">همه دوره‌ها</a> شروع کنید.</p></div>{% endfor %}</div>
+<h2 class="title-head mt-5">بسته‌های آموزشی</h2>
+<div class="row">{% for package in packages %}<div class="col-lg-4 m-b30"><div class="pricingtable-wrapper"><div class="pricingtable-main"><div class="frame-content"><h3 class="h4 title"><a href="{% url 'package' package.id %}">{{ package.title }}</a></h3><p>{{ package.summary }}</p></div><div class="pricing active">{{ package.price|toman }}</div></div><ul class="pricingtable-features"><li>{{ package.course_ids|length|fa }} دوره در مسیر</li><li>درس‌های متنی نمونه</li></ul><div class="btn-content"><a class="btn btn-primary w-100" href="{% url 'package' package.id %}">مشاهده مسیر</a></div></div></div>{% empty %}<div class="demo-panel"><p>بسته‌ای با این عبارت پیدا نشد.</p></div>{% endfor %}</div>
+{% else %}<div class="demo-panel"><h2 class="h4">بین دوره‌ها و بسته‌ها جستجو کنید</h2><p>عبارت کوتاهی بنویسید؛ عنوان دوره، توضیح، نام مدرس و عنوان بسته‌های آموزشی هر سه جستجو می‌شوند. {{ course_count|fa }} دوره در کاتالوگ موجود است.</p></div>{% endif %}
+</div></section>
+{% endblock %}
